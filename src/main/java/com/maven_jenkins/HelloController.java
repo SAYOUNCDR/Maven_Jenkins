@@ -1,3 +1,5 @@
+package com.maven_jenkins;
+
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.bind.annotation.GetMapping;
 
